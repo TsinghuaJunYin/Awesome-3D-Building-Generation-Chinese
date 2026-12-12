@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research Insights</title><style>body{max-width:1100px;margin:40px auto;padding:0 24px;font:16px/1.8 system-ui,sans-serif;color:#1f2328}a{color:#0969da}h1,h2{border-bottom:1px solid #d0d7de}table{border-collapse:collapse;display:block;overflow:auto}td,th{border:1px solid #d0d7de;padding:8px 12px;text-align:left}nav{margin-bottom:28px}</style></head><body><nav><a href="../index.html">Home</a> · <a href="../docs/papers.html">Papers</a> · <a href="../docs/insights.html">Insights</a> · <a href="../docs/benchmarks.html">Data and metrics</a></nav><main>
+<span id="1-连续修改的保持性让三维编辑更接近设计流程" hidden></span><span id="2-可测三维开口把立面语义连接到建筑参数" hidden></span><span id="3-多层连通沿功能图实体几何与运行接口逐步实现" hidden></span><span id="4-可执行程序把规则压缩与局部编辑结合起来" hidden></span><span id="5-真实影像弱对齐把城市资产生成接回地理环境" hidden></span><span id="6-模拟可用性可以沿几何到求解的接口逐项检查" hidden></span><span id="7-唯一可行几何数量让形态搜索的收益更具体" hidden></span><span id="8-奖励粒度与标注预算共同塑造线框学习" hidden></span><span id="9-候选几何的构造方式影响重建误差的分布" hidden></span><span id="10-物理反馈可以用于筛选训练回灌与条件引导" hidden></span><span id="11-来源识别形态相似与设计评价可形成分层标签" hidden></span><span id="12-补充观测与语义融合为重建提供两类增量信息" hidden></span><span id="13-观测边界定义决定补全任务的先验信息量" hidden></span><span id="14-对象表征实例识别与建模动作形成连续任务链" hidden></span><span id="15-保留中间输出让三维生成的贡献可逐层定位" hidden></span><span id="16-逐轮扩展测试揭示城市生成的累积变化" hidden></span><span id="17-地域与观测难度共同定义三维泛化任务" hidden></span><span id="18-细节层级应围绕渲染转换和物理用途配置" hidden></span><span id="19-尺寸与系统信息的来源决定图纸重建的条件" hidden></span><span id="20-纹理光度与对象身份提供互补的资产一致性" hidden></span><span id="21-几何参照与物理结果共同验证模拟接口" hidden></span><span id="22-可编辑构件把连续修改落到对象和连接上" hidden></span><span id="23-表面语义与工程关系组成互补的评价坐标" hidden></span><span id="24-参数化构造为几何有效性提供可检查的入口" hidden></span><span id="25-观测尺度与候选预算让重建比较更清楚" hidden></span><span id="26-生成反馈可以沿感知规则和物理三层组织" hidden></span><span id="27-联合几何与拓扑生成可以通过结构有效率检验" hidden></span><span id="28-屋顶开口和语义层级可以共用一套分层评价" hidden></span><span id="29-图像边界的收益可以沿高斯到网格逐级追踪" hidden></span><span id="30-重复生成的成本可以分为开发共享准备与单实例执行" hidden></span><span id="31-有效生成覆盖率可以按输入返回和完成三个层次组织" hidden></span><span id="32-观测增强与生成先验可以在相同输出接口上比较" hidden></span><span id="33-遮挡补全可以同时保存观测结构和推断结构" hidden></span><span id="34-多模态收益可以沿配准特征和连接三层定位" hidden></span><span id="35-高斯密集度与局部网格操作可以放在同一资源曲线上" hidden></span><span id="36-屋顶高度类型与纹理可以分别进入误差传播实验" hidden></span><span id="37-城市布局控制可以同时评价条件满足与空间迁移" hidden></span><span id="38-拓扑修复可以通过共同物理任务衡量收益" hidden></span><span id="39-几何先验可以同时指导候选生成和结构选择" hidden></span><span id="40-局部细节的分配预算可以跟随建筑任务变化" hidden></span><span id="41-人工角点可以作为可计量的多模态输入" hidden></span><span id="42-采集轨迹与重建算法可以形成端到端预算" hidden></span><span id="43-分层规格让建筑程序的修改对象更明确" hidden></span><span id="44-可调用技能可以通过跨建筑迁移检验" hidden></span>
+<h1 id="research-insights">Research Insights</h1>
+<h2 id="1-对象与程序让设计修改有明确的保持对象">1. 对象与程序：让设计修改有明确的保持对象</h2>
+<ul>
+<li><strong>从点操作走向构件编辑。</strong> <a href="https://doi.org/10.52842/conf.caadria.2024.1.169">Drag2Build</a>编辑单图建筑点云；<a href="https://doi.org/10.1145/3829340.3842245">CRAB</a>联合编码墙线、厚度、门窗宿主和邻接；<a href="https://arxiv.org/abs/2611.36220">ARCH3D</a>用对象层级组织构件。连续移动窗、调整墙厚、删除附属物时，应检查目标实现、保留区域漂移和连接变化。</li>
+<li><strong>程序提供可复用的操作单元。</strong> <a href="https://arxiv.org/abs/2611.03143">Visual-to-Executable</a>把视觉结构转成可执行规则；<a href="https://arxiv.org/abs/2612.07444">Building New York City with Agents</a>按场地、体量、楼层、立面等层级生成，并将重复构件汇集为参数化技能。程序长度、执行成功率、参数有效性和跨建筑技能迁移，比单次效果图更能说明复用价值。</li>
+</ul>
+<h2 id="2-几何与拓扑表征决定可生成和可修订的结构">2. 几何与拓扑：表征决定可生成和可修订的结构</h2>
+<ul>
+<li><strong>候选空间决定错误出现在哪里。</strong> <a href="https://doi.org/10.1109/iccv.2017.258">PolyFit</a>选择候选面，PolyGNN选择候选体，<a href="https://doi.org/10.1016/j.isprsjprs.2026.09.022">PC2Mesh</a>联合生成几何与拓扑token。候选召回、选择误差、最终闭合性应逐层报告；<a href="https://doi.org/10.1007/978-3-032-37432-5_33">Delaunay Canopy</a>等几何先验还可分别加入采样和结构选择。</li>
+<li><strong>反馈粒度与监督来源需要分开比较。</strong> <a href="https://openaccess.thecvf.com/content/CVPR2026/html/Liu_BuildingGPT_Auto-Regressive_Building_Wireframe_Reconstruction_Model_with_Reinforcement_Learning_CVPR_2026_paper.html">BuildingGPT</a>采用序列偏好，GREO使用边级反馈，BWFNet引入足迹弱标注。相同标注与候选预算下，漏边、伪边和拓扑有效率能更直接定位收益。</li>
+<li><strong>连接还要落到建筑用途。</strong> <a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Chang_Building-GAN_Graph-Conditioned_Architectural_Volumetric_Design_Generation_ICCV_2021_paper.pdf">Building-GAN</a>、Building-Diffusion与MANSION分别连接功能图、体素和场景。多层测试应保留楼层对应、楼梯、门墙和孤立空间检查；参数化屋顶或网格转CAD还需检查操作可执行性及编辑后的实体有效性。</li>
+</ul>
+<h2 id="3-观测与补全给可见结构和推断结构保留来源">3. 观测与补全：给可见结构和推断结构保留来源</h2>
+<ul>
+<li><strong>输入范围也是先验。</strong> <a href="https://doi.org/10.1016/j.autcon.2026.107052">开放边界补全研究</a>区分完整对象框、部分观测框和检测框。<a href="https://doi.org/10.1016/j.jfranklin.2026.109128">OccuPoint2Roof</a>先检测可见角点，再补缺失角点并决定连接；合成遮挡实验的顶点F1与边F1为0.933和0.913。评价时分别保留缺失区域、原可见区域、闭合率和错误跨洞连接。</li>
+<li><strong>多模态收益受配准和尺度影响。</strong> <a href="https://doi.org/10.5194/isprs-annals-XI-2-2026-187-2026">LoD2-Former</a>融合航片与高度图，<a href="https://doi.org/10.1016/j.autcon.2026.107138">双视图重建</a>通过极线采样建立对应。<a href="https://doi.org/10.5194/isprs-annals-XI-2-2026-127-2026">多源LoD2融合</a>在1000栋建筑上报告0.445米屋顶表面RMSE，街景纹理另成分支。几何精度、配准误差和纹理覆盖应分别计量。</li>
+<li><strong>增加观测也有成本。</strong> 补拍、<a href="https://doi.org/10.1016/j.autcon.2026.106775">无人机轨迹规划</a>和<a href="https://doi.org/10.14358/PERS.25-00218R3">人工影像角点</a>都会改变输入信息。记录实际视点、可见覆盖、人工修正时间及采集成本，才能与增加模型先验或合成训练样本公平比较。</li>
+</ul>
+<h2 id="4-立面与细节把开口表面和资产信息分层量测">4. 立面与细节：把开口、表面和资产信息分层量测</h2>
+<ul>
+<li><strong>窗的语义要对应三维尺寸。</strong> <a href="https://conf.dap.tuwien.ac.at/preprints/ecaade2025/ecaade2025_129.pdf">SAAF</a>提供墙窗掩码，窗口条件方法引入窗墙比控制。分割IoU、渲染窗墙比、三维开口面积和现场尺寸各有量测对象；相机、朝向和遮挡误差会沿转换传播。<a href="https://doi.org/10.5194/isprs-annals-XI-2-2026-293-2026">GT-LOD3</a>的32个成对建筑实例可支持屋顶、开口和语义层级检查。</li>
+<li><strong>图像边界的改进要追踪到网格。</strong> <a href="https://arxiv.org/abs/2607.03872">SharpSplat</a>监督RGB边界，<a href="https://doi.org/10.5194/isprs-annals-XI-2-2026-303-2026">SF-Recon</a>利用法线梯度、跨视筛除和深度约束生成网格。保存边界图、高斯、深度与网格，分别检查图像质量、平面误差、接缝和实体有效率。</li>
+<li><strong>细节预算应服从用途。</strong> <a href="https://openaccess.thecvf.com/content/ICCV2025/html/Yuan_Robust_and_Efficient_3D_Gaussian_Splatting_for_Urban_Scene_Reconstruction_ICCV_2025_paper.html">REUrbanGS</a>控制LoD密度，<a href="https://doi.org/10.1016/j.jobe.2026.116976">DGE-GS</a>沿缺陷边界增密。高斯数量、面数和局部修订成本应与巡检、测量或模拟精度成对报告；纹理、曝光和HBIM对象身份也应各自验收。</li>
+</ul>
+<h2 id="5-城市生成同时看条件控制持续扩展与地域迁移">5. 城市生成：同时看条件控制、持续扩展与地域迁移</h2>
+<ul>
+<li><strong>地理对齐与外观质量分开检查。</strong> <a href="https://arxiv.org/abs/2606.24138">Sat2City v2</a>从v1的合成高度图与随机外观扩展到真实影像、弱对齐纹理网格，并以生成几何锚定材质。评价应保留几何、纹理、地理对齐和整城留出结果。</li>
+<li><strong>扩展会改变已有区域。</strong> <a href="https://openaccess.thecvf.com/content/ICCV2025/html/Engstler_SynCity_Training-Free_Generation_of_3D_Worlds_ICCV_2025_paper.html">SynCity</a>逐块融合，Yo’City采用层次规划与场景图。逐轮记录旧区域漂移、接缝、实例重复和约束满足，比只评价最后一张城市图更能反映持续生成能力。</li>
+<li><strong>控制条件与迁移难度共同定义任务。</strong> <a href="https://doi.org/10.3390/computers15080488">RoBus</a>对齐道路、高度、影像和文本，以空间连通分组处理重叠瓦片；<a href="https://neurips.cc/virtual/2026/poster/149360">ArchWorld</a>关注地域误差。按城市、建筑类型、遮挡和高度来源分组，分别报告控制满足、多样性与跨城误差。</li>
+</ul>
+<h2 id="6-评价同时报告表面关系和全输入覆盖">6. 评价：同时报告表面、关系和全输入覆盖</h2>
+<ul>
+<li><strong>几何贴近与工程通过率能给出不同排序。</strong> <a href="https://arxiv.org/abs/2611.28197">S2Bench</a>中，Sol的5厘米覆盖率为95.6%、mIoU为63.2%、全场景工程通过率为27.3%；Opus的工程通过率为37.5%。门窗宿主、墙缝、支撑路径和构件身份，应与表面误差并列。</li>
+<li><strong>有效率必须标明分母。</strong> <a href="https://arxiv.org/abs/2611.40922">APM的RPLAN实验</a>在1000输入上返回859布局，其中732有效：返回有效率85.2%，全输入有效覆盖73.2%。输入、返回、完成、有效与失败类型应同时列出；完整住宅的同任务书比较另有设置。</li>
+<li><strong>尺度与搜索预算属于结果条件。</strong> <a href="https://arxiv.org/abs/2609.28061">AstraLOD3</a>按每栋建筑的SfM尺度计算点云指标；<a href="https://doi.org/10.1016/j.jag.2026.105583">网格到CAD</a>比较10、20、100条候选序列。比较前统一米制尺度、相机和采样，并列出候选数、修订次数与总时长。形态来源识别、形态相似和功能评价也应使用各自的标签。</li>
+</ul>
+<h2 id="7-物理接口沿几何转换追踪能耗风与日照误差">7. 物理接口：沿几何转换追踪能耗、风与日照误差</h2>
+<ul>
+<li><strong>明确哪些信息来自观测、推断或人工补充。</strong> <a href="https://doi.org/10.1016/j.autcon.2026.106882">Vector2BEM</a>需要人工补充竖向尺寸；<a href="https://doi.org/10.1016/j.autcon.2026.106981">GEMA</a>检查重建与模拟使用。几何、空间拓扑、围护与HVAC信息应分别登记，Ideal Loads等系统假设也应保留。</li>
+<li><strong>修复收益用共同物理任务衡量。</strong> <a href="https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-293-2026">LoD2图修复</a>连接水密性与流形一致性，<a href="https://doi.org/10.1016/j.buildenv.2026.114811">卫星风环境流程</a>将规则化足迹送入CFD。保存原模型、修复模型和参考模型，在统一天气、材料、设备与时程下比较求解成功率、物理误差和修复量。</li>
+<li><strong>筛选、回灌与引导改变生成流程的不同环节。</strong> <a href="https://doi.org/10.1016/j.buildenv.2026.115368">热舒适扩散</a>将较优模拟样本回灌训练，<a href="https://doi.org/10.1061/JCCEE5.CPENG-6386">Text2BIM</a>使用领域规则，<a href="https://doi.org/10.1016/j.enbuild.2026.117387">Sketch-to-Energy</a>连接逐时负荷。比较best-of-N、数据回灌和条件引导时，共享生成与求解预算，并对选中方案独立复核。</li>
+</ul>
+<h2 id="8-成本与方案覆盖计入共享准备重复输出和失败">8. 成本与方案覆盖：计入共享准备、重复输出和失败</h2>
+<ul>
+<li><strong>指标空间的候选数可能高估设计选择。</strong> <a href="https://doi.org/10.1016/j.apenergy.2026.128733">街区描述符投影研究</a>把2000个NSGA-II指标候选投影为51个唯一可行街区。应报告唯一几何、可行覆盖和独立物理排序，再决定增加采样还是改进逆映射。</li>
+<li><strong>复用收益随实例数量变化。</strong> <a href="https://arxiv.org/abs/2611.40922">APM</a>复用代理开发出的程序，<a href="https://arxiv.org/abs/2611.19773">SemLite-GS</a>共享初始化、选择性更新实例。累计成本应包含程序开发、SfM、分割、初始化、单次执行和人工修订；在相同有效覆盖与质量下，比较不同生产规模的平均成本。</li>
+</ul>
+</main></body></html>

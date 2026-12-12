@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>方法、设置与研究比较</title><style>body{max-width:1100px;margin:40px auto;padding:0 24px;font:16px/1.8 system-ui,sans-serif;color:#1f2328}a{color:#0969da}h1,h2{border-bottom:1px solid #d0d7de}table{border-collapse:collapse;display:block;overflow:auto}td,th{border:1px solid #d0d7de;padding:8px 12px;text-align:left}nav{margin-bottom:28px}</style></head><body><nav><a href="../index.html">Home</a> · <a href="../docs/papers.html">Papers</a> · <a href="../docs/insights.html">Insights</a> · <a href="../docs/benchmarks.html">Data and metrics</a></nav><main><h1 id="方法设置与研究比较">方法、设置与研究比较</h1>
+<p>把原论文的方法和研究设置，与可执行的后续比较配对。比较列描述可进一步开展的实验设计。</p>
+<h2 id="outdoor-thermal-comfort-guided-automatic-generation-of-3d-urban-building-layouts-a-classifier-free-conditional-diffusion-model">Outdoor thermal comfort-guided automatic generation of 3D urban building layouts: A Classifier-free conditional diffusion model</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.115368">Paper</a> · 发表／会期: 2026-12-01</p>
+<p>以多通道城市布局训练条件扩散，用风环境/UTCI模拟筛选较优样本并逐步回灌训练集，再以CFG调节生成分布的性能偏向。</p>
+<p><strong>研究设置：</strong> 模拟筛选、训练样本回灌与无分类器引导分别改变生成过程。</p>
+<p><strong>比较设计：</strong> 固定候选数量与求解器调用，分别改变筛选、训练回灌与引导强度。</p>
+<h2 id="automated-bim-to-bem-reconstruction-for-energyplus-thermal-load-simulation-using-bim-derived-room-boundary-data">Automated BIM-to-BEM reconstruction for EnergyPlus thermal load simulation using BIM-derived room boundary data</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2026.118264">Paper</a> · 发表／会期: 2026-12-01</p>
+<p>从BIM房间底面边界及归属信息出发，以二维拓扑解析和规则语义补全构造EnergyPlus热区负荷模型。</p>
+<p><strong>研究设置：</strong> 办公楼与地铁案例；IdealLoads假设属于负荷模型定义。</p>
+<p><strong>比较设计：</strong> 固定围护、时刻表及负荷假设，配对替换参考与预测房间边界。</p>
+<h2 id="surrogate-conditioned-optimizer-ranking-in-block-scale-urban-energy-design-a-comparison-of-policy-learning-and-pareto-search">Surrogate-conditioned optimizer ranking in block-scale urban energy design: A comparison of policy learning and Pareto search</h2>
+<p><a href="https://doi.org/10.1016/j.apenergy.2026.128733">Paper</a> · 发表／会期: 2026-12</p>
+<p>在共同DNN代理和查询预算下比较DDPG与NSGA-II，将12指标候选投影回可行街区，并用跨模型和气候案例检查排序。</p>
+<p><strong>研究设置：</strong> DDPG与NSGA-II使用共同DNN响应面；描述子候选再映射成可行几何。</p>
+<p><strong>比较设计：</strong> 对齐代理调用预算，再用独立物理求解评价唯一可行形体。</p>
+<h2 id="rethinking-level-of-detail-lod-for-bim-bem-workflows-geometry-envelope-and-hvac-effects-on-interoperability-and-energy-simulation">Rethinking level of detail (LoD) for BIM-BEM workflows: Geometry, envelope and HVAC effects on interoperability and energy simulation</h2>
+<p><a href="https://doi.org/10.1016/j.jobe.2026.117719">Paper</a> · 发表／会期: 2026-12</p>
+<p>在一栋复杂高校建筑上比较Revit—gbXML—DesignBuilder导出情景，分别检查几何、围护热工与HVAC信息对模拟的影响。</p>
+<p><strong>研究设置：</strong> 大学建筑Revit/gbXML/DesignBuilder流程；几何、围护和HVAC细节分别变化，该案例简化HVAC信息时相对实测热能高估36–59%。</p>
+<p><strong>比较设计：</strong> 分别改变几何、围护与HVAC信息，保留实测参照及其条件。</p>
+<h2 id="coupling-urban-morphology-with-non-geometric-building-stock-attributes-for-joint-optimization-of-building-energy-and-rooftopfacade-photovoltaic-potential-a-helsinki-urban-block-case-study">Coupling urban morphology with non-geometric building-stock attributes for joint optimization of building energy and rooftop–facade photovoltaic potential: A Helsinki urban-block case study</h2>
+<p><a href="https://doi.org/10.1016/j.scs.2026.108037">Paper</a> · 发表／会期: 2026-11-01</p>
+<p>以赫尔辛基1373个街区的形态及建筑存量属性训练XGBoost，接入3×3参数化场景与NSGA-II，分别优化EUI、屋顶与立面光伏潜力。</p>
+<p><strong>研究设置：</strong> 赫尔辛基街区形态、三乘三情景与NSGA-II搜索。</p>
+<p><strong>比较设计：</strong> 固定参数域，按情景分别报告可行形体及屋顶、立面贡献。</p>
+<h2 id="a-surrogate-assisted-framework-for-district-scale-urban-morphology-optimization-toward-reduced-building-energy-demand">A surrogate-assisted framework for district-scale urban morphology optimization toward reduced building energy demand</h2>
+<p><a href="https://doi.org/10.1016/j.apenergy.2026.128294">Paper</a> · 首次上线: 2026-06-27 · 发表／会期: 2026-11-01</p>
+<p>将可解释规划基因解码为形态指标，用EnergyPlus标签训练的代理评价并搜索开发强度与能源需求的区域折衷。</p>
+<p><strong>研究设置：</strong> 基因式片区配置通过连接EnergyPlus的代理评价。</p>
+<p><strong>比较设计：</strong> 按完整片区留出，同时比较单元预测与片区聚合结果。</p>
+<h2 id="automated-dimension-aware-bim-reconstruction-from-annotated-floorplans-through-optimization-based-textgeometry-matching">Automated dimension-aware BIM reconstruction from annotated floorplans through optimization-based text–geometry matching</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2026.107204">Paper</a> · 发表／会期: 2026-11</p>
+<p>以优化式文字—几何匹配连接图纸尺寸标注与几何，重建面向工程评价的尺寸感知BIM。</p>
+<p><strong>研究设置：</strong> 局部尺寸文本为图纸到BIM提供尺度与几何约束。</p>
+<p><strong>比较设计：</strong> 在同一图纸集配对完整、局部、带噪及缺失尺寸输入。</p>
+<h2 id="a-fully-automated-dm-bim-bem-pipeline-enabling-graph-based-intelligence-interoperability-and-performance-driven-early-design">A fully automated DM-BIM-BEM pipeline enabling graph-based intelligence, interoperability, and performance-driven early design</h2>
+<p><a href="https://doi.org/10.1016/j.aei.2026.104824">Paper</a> · 首稿: 2026-01-23 · 发表／会期: 2026-10</p>
+<p>将无结构B-rep通过几何清理、空间生成和拓扑图转为本体对齐的BIM，再与EnergyPlus模型进行可逆转换。</p>
+<p><strong>研究设置：</strong> Brep清理、空间重建、本体关联BIM及可逆EnergyPlus转换。</p>
+<p><strong>比较设计：</strong> 保留各转换前后的对象与边界图，量化信息传递。</p>
+<h2 id="automated-generation-and-surrogate-modeling-of-3d-urban-wind-simulation-based-on-physics-informed-graph-neural-networks-a-two-stage-framework">Automated generation and surrogate modeling of 3D urban wind simulation based on physics-informed graph neural networks: a two-stage framework</h2>
+<p><a href="https://doi.org/10.1016/j.aei.2026.104835">Paper</a> · 发表／会期: 2026-09</p>
+<p>用增强DDPM生成社区建筑布局，经自动CFD标签构建和T形采样训练动态优先物理图网络，预测三维风压与风速。</p>
+<p><strong>研究设置：</strong> DDPM布局及温度式空间采样连接物理信息图模型。</p>
+<p><strong>比较设计：</strong> 固定CFD调用，分别比较空间采样、场精度及入选方案性能。</p>
+<h2 id="adapting-occlusion-completion-methods-for-scan-to-bim-automation">Adapting occlusion completion methods for scan-to-BIM automation</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2026.107052">Paper</a> · 发表／会期: 2026-09</p>
+<p>识别完整对象边界参与归一化造成的信息泄漏，改为仅基于部分输入的无界补全，并学习对象范围及点置信度。</p>
+<p><strong>研究设置：</strong> 包围盒归一化改变补全模型可获得的物体范围信息。</p>
+<p><strong>比较设计：</strong> 固定观测点，比较局部输入盒、扰动估计盒与完整参照盒。</p>
+<h2 id="ready-to-sim-inverse-parametric-building-modeling-via-universal-anchor-representation-for-urban-simulation">Ready to Sim? Inverse Parametric Building Modeling via Universal Anchor Representation for Urban Simulation</h2>
+<p><a href="https://doi.org/10.1145/3770855.3819045">Paper</a> · 首次上线: 2026-08-08 · 发表／会期: 2026-08-08</p>
+<p>UAR以归一化层级锚点约束参数，再由DSL与编译器构建可编辑程序图；VLM结合叠加图反馈从顶视影像恢复参数。</p>
+<p><strong>研究设置：</strong> 层级锚点、城市表示、DSL编译器与顶视图视觉反馈。</p>
+<p><strong>比较设计：</strong> 对齐反馈轮数与人工输入，检查编译几何及参数传递。</p>
+<h2 id="video-driven-gaussian-splatting-for-as-built-building-geometry-with-energy-simulation">Video-driven Gaussian splatting for as-built building geometry with energy simulation</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2026.106981">Paper</a> · 首次上线: 2026-05-09 · 发表／会期: 2026-08</p>
+<p>GEMA用无人机视频、SfM与2DGS重建外部围护，再经平面化和封闭表面处理连接建筑能耗模拟。</p>
+<p><strong>研究设置：</strong> GEMA使用重建外壳及人工开窗修复。Building 1：PSSIM 0.84时模拟N/A，加密后0.68并得到20268 kWh；参照为模型模拟。</p>
+<p><strong>比较设计：</strong> 将影像设置与外壳闭合、修复时间、求解成功率及模型参照能耗偏差配对。</p>
+<h2 id="automated-bim-generation-from-inconsistent-multi-view-raster-architectural-drawings-with-missing-dimensions">Automated BIM generation from inconsistent multi-view raster architectural drawings with missing dimensions</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2026.106971">Paper</a> · 发表／会期: 2026-07</p>
+<p>联合处理方向、尺度或投影不一致且尺寸缺失的多视图栅格图纸，通过代价矩阵与匈牙利匹配建立对象对应并生成BIM。</p>
+<p><strong>研究设置：</strong> 代价矩阵与匈牙利匹配；原任务对象匹配F1约0.93。</p>
+<p><strong>比较设计：</strong> 分别记录对象匹配、尺度锚点、构件几何与完整模型转换。</p>
+<h2 id="mansion-multi-floor-language-to-3d-scene-generation-for-long-horizon-tasks">MANSION: Multi-floor lANguage-to-3D Scene generatIOn for loNg-horizon tasks</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Che_MANSION_Multi-floor_lANguage-to-3D_Scene_generatIOn_for_loNg-horizon_tasks_CVPR_2026_paper.html">Paper</a> · 首稿: 2026-03-12 · 发表／会期: 2026-06</p>
+<p>用全楼/分层语义规划与约束生长求解器生成竖向对齐的多层布局，并实例化可交互三维建筑和任务编辑。</p>
+<p><strong>研究设置：</strong> MansionWorld卡片描述1000楼、2至10层及超过10000房间；运行时切层具有独立接口。</p>
+<p><strong>比较设计：</strong> 先按模板分组划分，再评价竖向几何、导航路径及执行转换。</p>
+<h2 id="edges-compete-for-trust-group-relative-edge-optimization-for-building-reconstruction-from-point-clouds">Edges Compete for Trust: Group Relative Edge Optimization for Building Reconstruction from Point Clouds</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Edges_Compete_for_Trust_Group_Relative_Edge_Optimization_for_Building_CVPR_2026_paper.html">Paper</a> · 发表／会期: 2026-06</p>
+<p>GREO按几何对齐质量给边候选奖励，组内归一化成目标置信分布，以交叉熵及熵正则为边式线框方法提供密集训练监督。</p>
+<p><strong>研究设置：</strong> GREO使用边对齐奖励、组相对置信学习、交叉熵与熵项。</p>
+<p><strong>比较设计：</strong> 固定候选边、标注与计算预算，再比较奖励粒度。</p>
+<h2 id="buildinggpt-auto-regressive-building-wireframe-reconstruction-model-with-reinforcement-learning">BuildingGPT: Auto-Regressive Building Wireframe Reconstruction Model with Reinforcement Learning</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Liu_BuildingGPT_Auto-Regressive_Building_Wireframe_Reconstruction_Model_with_Reinforcement_Learning_CVPR_2026_paper.html">Paper</a> · 发表／会期: 2026-06</p>
+<p>将建筑线框编码为从足迹到屋顶的分层边序列，点云条件自回归预训练后，以PSF构造偏好对进行DPO及正样本NLL后训练。</p>
+<p><strong>研究设置：</strong> 层级自回归预训练后进行偏好优化，并保留正样本似然。</p>
+<p><strong>比较设计：</strong> 对齐观测与偏好对预算，同时检查序列质量和最终几何。</p>
+<h2 id="building-diffusion-graph-discrete-diffusion-model-for-architectural-volumetric-design-generation">Building-Diffusion: Graph Discrete Diffusion Model For Architectural Volumetric Design Generation</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2026W/CV4AEC/html/Sehaba_Building-Diffusion_Graph_Discrete_Diffusion_Model_For_Architectural_Volumetric_Design_Generation_CVPRW_2026_paper.html">Paper</a> · 发表／会期: 2026-06</p>
+<p>先自监督编码功能图，再在固定图结构上以离散去噪恢复体素节点类别，将条件扩散用于多层建筑体量的功能分配。</p>
+<p><strong>研究设置：</strong> CVPR 2026 CV4AEC工作坊研究；固定消息传递载体与生成占据具有各自的连接定义。</p>
+<p><strong>比较设计：</strong> 固定所需功能图，逐层检查体素、开口及路径连通。</p>
+<h2 id="buildanypoint-3d-building-structured-abstraction-from-diverse-point-clouds">BuildAnyPoint: 3D Building Structured Abstraction from Diverse Point Clouds</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Hua_BuildAnyPoint_3D_Building_Structured_Abstraction_from_Diverse_Point_Clouds_CVPR_2026_paper.html">Paper</a> · 首稿: 2026-02-27 · 发表／会期: 2026-06</p>
+<p>Loca-DiT先恢复稀疏或不均匀点云的完整分布，再以自回归模型生成紧凑建筑网格。</p>
+<p><strong>研究设置：</strong> AHN与LoD2BuildingPCC观测；模拟SfM/Sparse和真实ALS条件分别组织。</p>
+<p><strong>比较设计：</strong> 在补全与网格生成阶段保持建筑级划分及配对点数预算。</p>
+<h2 id="semi-automated-reconstruction-and-editing-of-building-energy-models-from-vector-floor-plans">Semi-automated reconstruction and editing of building energy models from vector floor plans</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2026.106882">Paper</a> · 发表／会期: 2026-05</p>
+<p>矢量平面经规则化墙体延伸和空间闭合形成拓扑中间层，补充竖向尺寸后生成gbXML，并支持自然语言编辑几何及运行参数。</p>
+<p><strong>研究设置：</strong> 矢量图提供平面信息；竖向尺寸和模型修订属于额外输入。</p>
+<p><strong>比较设计：</strong> 将尺寸输入、修复时间与空间闭合及下游模型误差一起记录。</p>
+<h2 id="automated-generation-of-building-energy-model-geometry-from-bim-derived-space-and-opening-volumes">Automated generation of building energy model geometry from BIM-derived space and opening volumes</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2026.106840">Paper</a> · 发表／会期: 2026-05</p>
+<p>从IFC空间体积和开口体积推导第二级空间边界，支持联合模型中的热交换几何抽象。</p>
+<p><strong>研究设置：</strong> 空间与开口体积依赖一致坐标、墙厚及相交处理。</p>
+<p><strong>比较设计：</strong> 分别扰动坐标、墙厚与相交情况，检查边界图变化。</p>
+<h2 id="bwfnet-3d-building-reconstruction-via-building-wireframe-from-single-off-nadir-image-with-semi-weak-supervision">BWFNet: 3D building reconstruction via building wireframe from single off-nadir image with semi-weak supervision</h2>
+<p><a href="https://doi.org/10.1016/j.eswa.2025.131047">Paper</a> · 发表／会期: 2026-04-25</p>
+<p>以3个足迹点和4个屋顶点替代框表示，用结构/角点双解码及几何一致性训练，把大量足迹弱标注与少量完整三维标签结合。</p>
+<p><strong>研究设置：</strong> BWFNet组合少量完整标注、弱标注及几何关键点先验。</p>
+<p><strong>比较设计：</strong> 对齐完整与弱标注投入，先测候选召回，再测最终线框质量。</p>
+<h2 id="street-view-imagery-based-method-for-reconstructing-3d-building-façade-openings">Street view imagery-based method for reconstructing 3D building façade openings</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2026.106842">Paper</a> · 发表／会期: 2026-04</p>
+<p>对街景全景推导相机内参，将开口像素映射为三维坐标，细化既有低LoD建筑的立面开口。</p>
+<p><strong>研究设置：</strong> 阿姆斯特丹街景全景、相机几何与立面开口对应。</p>
+<p><strong>比较设计：</strong> 配对掩码、相机估计及定向开口面积，定位窗墙比误差。</p>
+<h2 id="bim-geometric-error-detection-for-building-energy-model-generation">BIM geometric error detection for building energy model generation</h2>
+<p><a href="https://doi.org/10.1016/j.jobe.2026.115667">Paper</a> · 发表／会期: 2026-03</p>
+<p>用计算实体几何刻画表面、碰撞和空间三类错误，分别设计检测算法，定位BIM转BEM时影响模拟的几何问题。</p>
+<p><strong>研究设置：</strong> 构造实体几何支持显式识别与模拟有关的BIM误差。</p>
+<p><strong>比较设计：</strong> 固定物理假设，逐类注入几何误差并测下游响应。</p>
+<h2 id="accurate-urban-solar-potential-estimation-empowered-by-multimodal-3-d-building-reconstruction-a-case-study-in-landshut-germany">Accurate urban solar potential estimation empowered by multimodal 3-D building reconstruction: a case study in Landshut, Germany</h2>
+<p><a href="https://doi.org/10.1016/j.apenergy.2025.127231">Paper</a> · 发表／会期: 2026-02</p>
+<p>融合RGB、DSM与点云重建建筑几何，再计算日照、光伏布置及太阳能潜力，并在Landshut分析误差与不确定性。</p>
+<p><strong>研究设置：</strong> Landshut多模态影像、DSM及点观测，配有人工作几何参照。</p>
+<p><strong>比较设计：</strong> 对齐气象和太阳能设置，替换几何后分别检查屋顶与立面贡献。</p>
+<h2 id="an-automated-framework-for-converting-point-cloud-data-to-building-information-modeling-with-segmentation-and-refinement">An automated framework for converting point cloud data to building information modeling with segmentation and refinement</h2>
+<p><a href="https://doi.org/10.1016/j.engappai.2025.112915">Paper</a> · 发表／会期: 2026-01</p>
+<p>结合深度语义分割、无监督实例聚类、参数提取与边角精化生成IFC；以145个住宅室内场景开展评价。</p>
+<p><strong>研究设置：</strong> 高密度住宅室内扫描定义采集条件。</p>
+<p><strong>比较设计：</strong> 按原始室内空间划分，配对点密度退化与构件细化质量。</p>
+<h2 id="visual-to-executable-procedural-reconstruction-of-buildings">Visual-to-Executable Procedural Reconstruction of Buildings</h2>
+<p><a href="https://arxiv.org/abs/2611.03143">Paper</a> · 首稿: 2026-11-02 · 发表／会期: 2026</p>
+<p>分开预测立面全局布局树和局部构件参数，以渲染反馈修正结构，再确定性编译为可编辑的CGA程序。</p>
+<p><strong>研究设置：</strong> 布局树、局部参数及视觉反馈编译为可执行CGA建筑。</p>
+<p><strong>比较设计：</strong> 固定语法库，对人工、检索和学习程序施加同一编辑序列。</p>
+<h2 id="sat3dgen-comprehensive-street-level-3d-scene-generation-from-single-satellite-image">Sat3DGen: Comprehensive Street-Level 3D Scene Generation from Single Satellite Image</h2>
+<p><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/7edc4f114647cea088db4e27ff330d03-Abstract-Conference.html">Paper</a> · 首稿: 2026-05-14 · 发表／会期: 2026</p>
+<p>以重力密度损失、边界空间token、相对深度先验与透视视图训练改善单幅卫星图到街景三维场的几何质量。</p>
+<p><strong>研究设置：</strong> Sat3DGen在VIGOR域外比较报告高度RMSE 6.76 m与5.20 m；保留正射输入、水平全景及地形假设。</p>
+<p><strong>比较设计：</strong> 固定参照高度来源，按地形、相机倾角及留出地域分层。</p>
+<h2 id="archsym-detecting-3d-grounded-architectural-symmetries-in-the-wild">ArchSym: Detecting 3D-Grounded Architectural Symmetries in the Wild</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Chen_ArchSym_Detecting_3D-Grounded_Architectural_Symmetries_in_the_Wild_CVPR_2026_paper.html">Paper</a> · 首稿: 2026-04-24 · 发表／会期: 2026</p>
+<p>从SfM及跨视图匹配标注建筑反射对称，以相对预测场景几何的有符号距离图，从单图定位三维对称面。</p>
+<p><strong>研究设置：</strong> ArchSym将建筑对称定位到重建几何。</p>
+<p><strong>比较设计：</strong> 在测试矩阵交叉地域、视角数量、遮挡及背景难度。</p>
+<h2 id="proxybuild-text-guided-structured-3d-building-generation-with-mesh-anchored-procedural-proxies">ProxyBuild: Text-Guided Structured 3D Building Generation with Mesh-Anchored Procedural Proxies</h2>
+<p><a href="https://arxiv.org/abs/2609.23386">Paper</a> · 首稿: 2026-09-20</p>
+<p>以面—边双图预测壳体代理角色，再由语言属性、资产检索和硬约束装配生成可局部编辑的建筑构件。</p>
+<p><strong>研究设置：</strong> ProxyBuild完整模型ACC 91.5%、NCR 95.7%；移除硬约束后ACC仍91.5%，NCR为73.6%。</p>
+<p><strong>比较设计：</strong> 固定语义标签，分别改变分面、检索及求解约束。</p>
+<h2 id="citylift-compositional-3d-urban-generation-from-a-single-image">CityLift: Compositional 3D Urban Generation from a Single Image</h2>
+<p><a href="https://arxiv.org/abs/2610.32728">Paper</a> · 首稿: 2026-10-23</p>
+<p>联合生成场景骨架与建筑实例，再以共享坐标映射将场景条件传入局部流模型，输出保持楼群空间关系的独立纹理网格。</p>
+<p><strong>研究设置：</strong> CityLift组织场景与实例双尺度；F-score阈值使用网格单位。</p>
+<p><strong>比较设计：</strong> 保持资产与场景留出，比较参考和估计相机、掩码。</p>
+<h2 id="any2building-unifying-point-clouds-and-images-for-building-reconstruction-via-shared-spatial-queries">Any2Building: Unifying Point Clouds and Images for Building Reconstruction via Shared Spatial Queries</h2>
+<p><a href="https://arxiv.org/abs/2611.23187">Paper</a> · 首稿: 2026-11-17</p>
+<p>以占据监督的共享三维查询对齐点云、俯视图及几何先验，统一结构生成，再通过表面流模型与低多边形重构获得LoD2。</p>
+<p><strong>研究设置：</strong> Any2Building使用四类观测，并区分占据、表面及简化几何。</p>
+<p><strong>比较设计：</strong> 逐模态配对观测预算，按城市组及输出阶段分别报告。</p>
+<h2 id="proc-gs-procedural-building-generation-for-city-assembly-with-3d-gaussians">Proc-GS: Procedural Building Generation for City Assembly with 3D Gaussians</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2025W/USM3D/html/Li_Proc-GS_Procedural_Building_Generation_for_City_Assembly_with_3D_Gaussians_CVPRW_2025_paper.html">Paper</a> · 首稿: 2024-12-10 · 发表／会期: 2025-06</p>
+<p>将程序规则嵌入3DGS优化，提取共享基础资产及实例变化，再通过重复/缩放/装配生成可编辑建筑与城市场景。</p>
+<p><strong>研究设置：</strong> ProcGS为CVPR 2025 USM3D工作坊研究；多视图观测与人工立面规则组成输入。</p>
+<p><strong>比较设计：</strong> 固定规则库，将规则编写、编辑时间与渲染质量一起统计。</p>
+<h2 id="generative-gaussian-splatting-for-unbounded-3d-city-generation">Generative Gaussian Splatting for Unbounded 3D City Generation</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Xie_Generative_Gaussian_Splatting_for_Unbounded_3D_City_Generation_CVPR_2025_paper.html">Paper</a> · 首稿: 2024-06-10 · 发表／会期: 2025-06</p>
+<p>以可见BEV-Point和空间感知解码器产生高斯属性，在固定相机覆盖下控制可见点规模，实现城市级前馈生成。</p>
+<p><strong>研究设置：</strong> GaussianCity使用BEV点及可见视图；CPU/GPU与渲染设置影响耗时。</p>
+<p><strong>比较设计：</strong> 对齐视角、硬件及密度设置，比较耗时和图像、几何质量。</p>
+<h2 id="point2building-reconstructing-buildings-from-airborne-lidar-point-clouds">Point2Building: Reconstructing buildings from airborne LiDAR point clouds</h2>
+<p><a href="https://doi.org/10.1016/j.isprsjprs.2024.07.012">Paper</a> · 首稿: 2024-03-04 · 首次上线: 2024-07-26 · 发表／会期: 2024-09</p>
+<p>点云条件自回归预测顶点和面，结合token级约束、整网格检查及拒绝采样生成建筑多边形网格。</p>
+<p><strong>研究设置：</strong> Point2Building使用柏林、塔林建筑观测，并涉及重训、拒绝采样及网格有效性检查。</p>
+<p><strong>比较设计：</strong> 将拒绝候选及合法性检查成本计入同一生成预算。</p>
+<h2 id="building-gan-graph-conditioned-architectural-volumetric-design-generation">Building-GAN: Graph-Conditioned Architectural Volumetric Design Generation</h2>
+<p><a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Chang_Building-GAN_Graph-Conditioned_Architectural_Volumetric_Design_Generation_ICCV_2021_paper.pdf">Paper</a> · 首稿: 2021-04-27 · 发表／会期: 2021-10</p>
+<p>用层次功能图和非均匀体素图表示多层建筑，以跨图指针模块在GAN中分配空间功能，兼顾楼层与全楼关系。</p>
+<p><strong>研究设置：</strong> Building-GAN通过跨图指针连接功能图与体素图。</p>
+<p><strong>比较设计：</strong> 固定功能图，在转换后分别评价共享边界、开口及可通行路径。</p>
+<h2 id="构件修改与验证">构件、修改与验证</h2>
+<table>
+<thead>
+<tr>
+<th>研究</th>
+<th>表征与机制</th>
+<th>可开展的控制比较</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1145/3829340.3842245">CRAB: Cuboid-based Representation for As-built BIM from Point Clouds</a></td>
+<td>ProposalNet预测墙、门窗等语义长方体，AssemblyNet以关系感知Flow Matching联合调整几何与连接；固定标记控制局部编辑，开口宿主关系用于IFC实例化。</td>
+<td>固定组件匹配规则，分别比较纯Structured3D和完整CrabSet训练、自动组装和人工粗初始化；连续修改开口后记录宿主保持、墙体厚度和邻接变化。</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2611.36220">ARCH3D: Agentic Reconstruction of hierarCHical 3D building models</a></td>
+<td>智能体结合照片语义、分割掩码和稠密COLMAP测量生成层级模型，再迭代检查与修改。对象层级让附属物删除和构件编辑具有明确目标。</td>
+<td>沿删除临时设施、移动窗洞、修订立面三步连续修改，保存对象ID与每步渲染；在共同相机和尺度下比较目标变化、相邻构件保持及总耗时。</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2611.28197">From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment</a></td>
+<td>S2Bench让编码智能体测量点云，在CAD/BIM内核中构造带类标构件，再按残差修订。并行团队使用绑定版本的任务和提案，评价同时覆盖表面、语义和工程关系。</td>
+<td>建筑研究先单列室内与立面子集，再按尺度和构件数量分层；比较测量残差、独立关系检查与团队协作，固定总预算并记录修订冲突。</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2609.28061">AstraLOD3: Zero-shot multimodal agentic reconstruction of LOD3 building models</a></td>
+<td>多视图照片、标定相机、过滤后的稀疏SfM点云和自然语言规范共同输入，智能体选择Python与Blender操作生成建筑模型；消融指导、观测模态、配置及运行波动。</td>
+<td>先为每栋建筑统一尺度与相机，再重复运行模态消融；分列投影一致性、开口位置、物理尺度误差和时间，并记录建筑间波动。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-annals-XI-2-2026-331-2026">Point2WSS: Reconstructing LoD2 Buildings from Aerial LiDAR Data using Multimodal Learning and Weighted Straight Skeleton</a></td>
+<td>从点云学习数量可变的连续建筑参数，以轮廓、高度和坡度驱动Weighted Straight Skeleton构造屋面与挤出实体。参数表征把规则化几何与学习输出接到一起。</td>
+<td>按真实测区和屋顶复杂度留出，分别记录轮廓、坡度、高度误差及实体有效率；在固定点数下改变稀疏度与遮挡，检验参数误差向网格和模拟输入的传播。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.jag.2026.105583">Automated conversion of unstructured mesh models to structured parametric CAD models for architectural applications</a></td>
+<td>GCNMOPNet推断合理的CAD建模操作序列，隐式剖面转为直线、圆弧和圆等显式轮廓，再执行实体操作。输出包含可编辑参数与建模历史。</td>
+<td>固定候选序列预算，比较几何重合、操作合法性与后续修改成功；对窗洞尺寸、屋顶坡度和构件高度进行相同幅度编辑，记录重新构造成功率与局部保持。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026">Closing the Loop: Perceptually-Guided Iterative Generation of LoD2.0 3D Building Meshes for Building Digital Cousin development</a></td>
+<td>在自回归BDC生成器上扩展顶点离散词表，加入潜在图像条件和Building Mesh Quality Index，以反馈组织多轮生成。</td>
+<td>在相同候选数与轮数下比较一次生成、BMQI筛选和迭代反馈；同时保存相似性、唯一几何数量和独立实体检查，按建筑类型报告收益。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-archives-L-4-W2-2026-87-2026">Towards AI-Generated 3D City Models: Bridging Research and Practice</a></td>
+<td>在原测试集与共同独立测区比较BWFormer线框和Point2Building网格；线框经硬平面约束转为实体，用val3dity按ISO19107检查多边形及实体，并同样检查参考真值。</td>
+<td>同时评价原输出与统一修复后的模型，固定容差并公布有效率分母；将真值有效性、修复时间、体积偏差及模拟可导入率并列。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1061/JCCEE5.CPENG-6386">Text2BIM: Generating Building Models Using a Large Language Model-Based Multiagent Framework</a></td>
+<td>多智能体将设计意图转为调用建模API的程序，领域规则检查反馈到修订过程；Vectorworks原型支持对话式建模和内部布局生成。</td>
+<td>固定任务与规则集，比较单智能体、多角色和检查反馈；按楼层、尺寸、材料及开口逐项计分，再连续修改并记录人工干预和保持性。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117387">Sketch-to-Energy model automation with multimodal LLMs and retrieval-augmented generation</a></td>
+<td>多模态模型清理草图并识别房间功能与尺寸，计算机视觉生成墙窗坐标；RAG从同气候区EnergyPlus案例提取热工参数和运行时刻表，形成可执行模拟输入。</td>
+<td>将参考/预测几何与参考/检索参数交叉替换，分解负荷误差来源；按源项目和气候留出，并在相同天气和时刻表下比较窗洞编辑后的性能变化。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="表征观测与可用输出">表征、观测与可用输出</h2>
+<table>
+<thead>
+<tr>
+<th>研究</th>
+<th>机制</th>
+<th>可开展的比较</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1016/j.isprsjprs.2026.09.022">PC2Mesh: Reconstruction of building polygonal meshes from airborne LiDAR point clouds</a></td>
+<td>将任意边数多边形编码为统一token序列，由Transformer自回归学习几何与拓扑的联合分布；输出紧凑建筑网格。</td>
+<td>固定点密度、网格token预算与后处理，比较联合token和顶点—面分阶段生成；同时记录距离、边召回、实体有效率及复杂建筑分组结果。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.isprsjprs.2025.12.012">Synthetic learning for primitive-based building model reconstruction from point clouds</a></td>
+<td>用10类屋顶图元生成100000个不同尺度建筑，对面内、边和角点分别采样；两个轻量Transformer分别分类图元并估计参数，再迁移到实测点云。</td>
+<td>同预算比较均匀采样、边角强化与混合噪声；按屋顶组合、密度与传感平台留出，分别评价类别、参数及组合后几何有效性。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-annals-XI-2-2026-293-2026">GT-LOD3: LOD3 Semantic 3D Building Reconstruction Benchmark Dataset</a></td>
+<td>32个LoD3建筑实例配对UAS点云、影像、点标签与人工重建模型，以开口级检测、投影几何和语义完整性组织统一评价。</td>
+<td>按建筑及地点留出，固定坐标配准和投影规则，联合报告窗门实例F1、表面误差、语义完整率及水密/拓扑有效率。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-annals-XI-2-2026-303-2026">SF-Recon: Simplification-Free Lightweight Building Reconstruction via 3D Gaussian Splatting</a></td>
+<td>法线梯度引导高斯优化，多视图边一致性筛除后，利用深度约束轨迹和Delaunay三角化输出轻量表面。</td>
+<td>固定影像、相机和面数预算，比较边引导、剪枝及深度约束的组合；绘制几何误差—面数—总耗时曲线并检查闭合性。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-203-2026">SVI2LoD3: Agent-Driven Reconstruction of LoD3 Façade Openings in Semantic 3D City Models from Volunteered Street View Imagery using Large Language and Visual Models</a></td>
+<td>零样本分割、LLM细化与专家程序协同生成窗门，保持CityGML部件层级；FFD平均全局及局部视觉特征余弦距离。</td>
+<td>在同一掩码下比较分割、语言细化及规则投影，按楼与街景来源留出；联合记录实例精确率/召回、FFD、三维位置误差和CityGML校验。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-annals-X-4-W8-2025-861-2026">Graph-Based Deep Learning for Mesh-Based 3D Building Reconstruction</a></td>
+<td>用法线及连通关系分离屋顶，构造一环和二环面邻域；多输入U形网络学习局部特征并定位角点，形成简化建筑表示。</td>
+<td>固定三角网格与特征，比较一环、二环及跨尺度邻域；扫描三角密度和噪声，联合评价角点召回、屋脊连接与表面距离。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-285-2026">Robust and Detailed 3D Building Model Generation from Airborne Laser Scanning Point Clouds via Piecewise Affine-Linear Mumford-Shah Segmentation</a></td>
+<td>分段仿射Mumford–Shah分割、图割多边形规整及全局屋顶平面估计，把公开LiDAR与地籍轮廓变成细化屋顶；作为几何基线。</td>
+<td>固定地籍轮廓和点云，比较学习网格、图元拟合与该几何基线；按屋顶复杂度、轮廓误差、接缝和水密性报告。</td>
+</tr>
+<tr>
+<td><a href="https://link.springer.com/article/10.1007/s12518-026-00748-5">A unified framework for 3D building surface reconstruction from fused LiDAR and photogrammetric data</a></td>
+<td>ICP对齐、缺口提取和Laplacian补充后，先评价点云差异及完整度，再以Marching Cubes构造建筑表面，为学习重建提供观测基线。</td>
+<td>固定相机及坐标参照，比较单源、直接融合和缺口增强，再接同一网格器；分别测观测覆盖、配准误差、补点偏差及最终表面误差。</td>
+</tr>
+<tr>
+<td><a href="https://elib.dlr.de/227279/">GeoPriorPC: Nadir-view to 3D Point Cloud Reconstruction for buildings via Two-Stage Diffusion Priors</a></td>
+<td>第一阶段从天底影像预测倾斜表面法线的潜表示，第二阶段DiPT同时以adaLN-Zero和局部交叉注意力注入先验，连接全局形状与局部空间关系。</td>
+<td>固定点数与训练预算，比较像素法线、潜法线和单独注意力支路；按屋顶类别、视角与未见地点评价CD、EMD和固定阈值F1。</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2611.40922">Adversarial Procedural Modeling: Learning Programs for Building Interiors</a></td>
+<td>生成代理编写概率程序，判别代理编写批量约束检查，来源追踪把失败定位到程序行；编译后的程序按任务书、功能图、空间布局和家具资产逐级采样。</td>
+<td>固定任务书、随机种子与资产库，比较逐场景代理和复用程序；联合记录有效输入覆盖、门图连通、家具通行、修改保持及开发成本摊销。</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2607.03872">SharpSplat: Edge-Regularized 3D Gaussian Splatting for High Fidelity Urban Building Reconstruction from UAV images</a></td>
+<td>SAM3建筑掩码与Sobel边形成监督，让渲染RGB梯度对齐建筑边界；在既有3DGS结构上研究外观边界改善。</td>
+<td>固定相机、分割掩码与迭代数，比较边损失权重及分割误差；同时加测深度、平面和网格误差，研究图像改善如何传递到几何。</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2611.19773">SemLite-GS: Semantic-Selective Parallel Gaussian Splatting for Lightweight Building Reconstruction from UAV Oblique Imagery</a></td>
+<td>正射参考图统一建筑身份并传播到斜视影像；并行PGSR仅更新目标高斯、保留上下文遮挡，再用建筑平面指导SDF优化和自适应面分配。</td>
+<td>固定分辨率、相机与目标数，比较全场景、逐实例和选择性并行；按目标数绘制总时间、显存、边界和表面误差曲线，并计入共享初始化。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="结构恢复对齐与模型使用">结构恢复、对齐与模型使用</h2>
+<table>
+<thead>
+<tr>
+<th>研究</th>
+<th>机制</th>
+<th>比较设计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1016/j.jag.2026.105645">3D building wireframe reconstruction via edge point regression</a></td>
+<td>自监督预训练后，以边点回归预测候选，再回归方向、偏移和长度；点到线及投影约束联合边匹配和NMS，形成结构化屋顶线框。</td>
+<td>固定点数和标注预算，消融预训练、投影损失及NMS；按密度、缺角和屋顶复杂度分层，同时报告几何误差、连接正确率及内存。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.jfranklin.2026.109128">OccuPoint2Roof: A progressive joint completion and reconstruction framework for 3D building roofs from occluded LiDAR point clouds</a></td>
+<td>通道注意检测可见角点，Transformer根据全局上下文推断缺失角点，最后用边中点附近的点云支撑连接混合顶点集。</td>
+<td>在同一完整屋顶上施加匹配遮挡，分别评价可见/缺失角点；改变遮挡形状、点密度及生成预算，联合报告闭合率和错误跨洞连接。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.displa.2026.103478">LCSR: Low-cost surface reconstruction for outdoor monolithic buildings based on Gaussian splatting</a></td>
+<td>密集高斯保留细节，双重过滤借助初始点云去除周边漂浮体，平面几何约束对齐建筑表面，连接高斯优化与网格提取。</td>
+<td>固定视图、迭代和网格分辨率，逐项加入密集化、过滤和平面约束；保存内存峰值、总时长、几何F1和细部保持的Pareto曲线。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.autcon.2026.107138">2 views to 3D: Spatially aligned structure reconstruction using large generative models</a></td>
+<td>图像到triplane Transformer与混合triplane–NeRF渲染相连，通过极线引导的跨视图采样和注意聚合建立空间对应。</td>
+<td>固定两张输入及相机，扫描基线距离和共同可见率；同时评价新视图质量、表面误差、尺度和完整度，将对齐增益定位到几何及外观。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.isprsjprs.2026.02.033">Efficient multi-objective dynamic programming for building mesh optimization with 3D lines</a></td>
+<td>沿三维线提取局部子网格，以动态规划联合周长和二面角重三角化；自适应目标权重与概率决策缩减搜索。</td>
+<td>固定原网格及线约束，交叉消融自适应权重和概率剪枝；比较几何精度、边保持、拓扑有效率及时间，扫描线定位误差。</td>
+</tr>
+<tr>
+<td><a href="https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/351/2026/">CityZen: LOD2 building reconstruction with a point cloud-free model-driven approach</a></td>
+<td>单目高度估计、屋顶类型分类和模型驱动构造组成流水线；比较DSMNet、HTC-DC-Net和TSE-Net，轮廓限定几何范围，高度及语义驱动三维实例。</td>
+<td>交叉替换参考/预测高度和屋顶类别，分解三维误差；按城区和建筑类型留出，记录高度误差、屋顶匹配、体积与有效实体率。</td>
+</tr>
+<tr>
+<td><a href="https://isprs-annals.copernicus.org/articles/XII-4-W1-2026/293/2026/">Assessing and fixing LOD2 building models for Urban Energy Digital Twin</a></td>
+<td>把网格连接写为图，以边界、邻接和局部几何定位缺陷，执行几何约束的修补，恢复水密和二维流形一致性。</td>
+<td>保留修复前后模型，在统一容差下记录缺陷、体积、面积与可导入率；使用同一天气和热参数比较模拟变化及修复成本。</td>
+</tr>
+<tr>
+<td><a href="https://isprs-annals.copernicus.org/articles/XI-2-2026/127/2026/">Multi-Source Fusion of Roof Skeletons, LiDAR and Street-View Imagery for Semi-Automated LoD-2 Building Modelling</a></td>
+<td>把HEAT屋顶骨架投影到地理坐标，分两阶段融合LiDAR确定屋顶并初始化地面；街景选择、分割和单应变换生成立面纹理。</td>
+<td>匹配屋顶骨架及LiDAR，对比简单赋高、两阶段融合和地面初始化；分别统计屋顶误差、完整模型率、纹理覆盖及人工修订。</td>
+</tr>
+<tr>
+<td><a href="https://www.mdpi.com/2073-431X/15/8/488">RoBus: A Multimodal Dataset for Controllable Road Networks and Building Layout Generation</a></td>
+<td>对齐六通道图像、道路图、带高度建筑及模板文本，支持条件布局生成；将重叠瓦片按空间连通分组后划分数据。</td>
+<td>固定空间划分和训练预算，比较图像、图及文本条件；分别评价道路连通、建筑有效率、密度/高度分布、控制满足率及多样性。</td>
+</tr>
+<tr>
+<td><a href="https://isprs-annals.copernicus.org/articles/XI-2-2026/187/2026/">LoD2-Former: Multi-Modal Transformer-Based 3D Building Wireframe Reconstruction</a></td>
+<td>双流Transformer融合LiDAR高度图与航片特征，再进行二维角点检测、三维提升及边预测；以同栋建筑标识对齐影像、点云及屋面标注。</td>
+<td>固定训练建筑和标注预算，比较高度图、影像及双流融合；再施加配准偏移与LiDAR稀疏化，记录角点、边、闭合率及跨数据表现。</td>
+</tr>
+<tr>
+<td><a href="https://isprs-annals.copernicus.org/articles/XI-2-2026/207/2026/">RoofVIP Benchmark Dataset: 2D Roof Planar Polygons and Very High-Resolution Digital Orthophotos Pairs for Building Roof Reconstruction</a></td>
+<td>将高分辨率RGB正射影像与二维屋顶矢量配对，提供预定义训练、验证及测试划分，支持几何感知屋顶解析比较。</td>
+<td>固定划分和输入分辨率，比较分割与矢量生成；按复杂度报告区域IoU、边界/角点及多边形有效率，再统一赋高评价三维误差传播。</td>
+</tr>
+<tr>
+<td><a href="https://isprs-annals.copernicus.org/articles/XI-2-2026/439/2026/">From Pixels to Polylines: Extracting City-scale Vectorized Roof Structures with Line Segment Detection Networks</a></td>
+<td>比较ULSD、HAWP、F-Clip和L-CNN屋顶线段流程，将影像瓦片与GeoJSON标注对齐，并把预测线段转入地理坐标和矢量格式。</td>
+<td>统一数据划分、像元尺度和后处理，保留线段/交点指标及矢量有效率；分开统计模型预测和拼接清理的增益与耗时。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="几何先验观测与可执行结构">几何先验、观测与可执行结构</h2>
+<table>
+<thead>
+<tr>
+<th>研究</th>
+<th>机制</th>
+<th>可开展的比较</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://link.springer.com/chapter/10.1007/978-3-032-37432-5_33">Delaunay Canopy: Building Wireframe Reconstruction from Airborne LiDAR Point Clouds via Delaunay Graph</a></td>
+<td>面法向生成边二面角，邻边聚合形成顶点角点评分；按曲率缩小角点搜索空间，并以Delaunay最短路径评分调制线段查询。</td>
+<td>固定点云和模型预算，交叉均匀采样、角点评分、路径先验及图连接；按噪声、密度、内角和复杂屋顶留出，分别评价顶点、边和拓扑。</td>
+</tr>
+<tr>
+<td><a href="https://www.mdpi.com/2220-9964/15/2/92">Airborne LiDAR Point Cloud Building Reconstruction Based on Planar Optimal Combination and Feature Line Constraints</a></td>
+<td>自适应超体素与全局图割提取屋顶平面，投影轮廓及高度变化补足竖向结构，再以屋脊和谷线约束候选平面的假设—选择。</td>
+<td>匹配候选平面数量和求解预算，交叉竖墙推断与特征线约束；同时报告点面拟合、独立几何参照、闭合性、面数和小结构保留。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.14358/PERS.25-00218R3">Three-dimensional Building Reconstruction from Airborne Lidar and Optical Imagery with Optimized Energy Weighting</a></td>
+<td>区域生长和迭代投票改进平面分割，人工影像角点回投到物方以推断立面；二进制线性规划选择闭合多面体，贝叶斯优化调节能量项权重。</td>
+<td>固定点密度、影像和人工角点数量，比较固定权重与贝叶斯调权；按建筑形状及遮挡留出，以几何误差、闭合性、复杂度和标注时间评价。</td>
+</tr>
+<tr>
+<td><a href="https://www.sciencedirect.com/science/article/pii/S2666165926001778">Region-aware neural radiance fields for three-dimensional building reconstruction and facade detail preservation</a></td>
+<td>三维空间注意场提高复杂纹理区域采样，学习SDF提取网格并单独合成纹理；区域引导的局部细化保留关键立面几何。</td>
+<td>固定视点、采样总数与训练预算，交叉区域采样、SDF解耦和局部细化；同时报告全局表面、关键区域细节与纹理指标。</td>
+</tr>
+<tr>
+<td><a href="https://www.sciencedirect.com/science/article/pii/S2352710226017985">An integrated damage-fidelity and geometry-enhancing Gaussian Splatting framework for post-earthquake building reconstruction</a></td>
+<td>SfM粗几何初始化后，用曲率与边界变化率驱动增密，分层颜色聚类及门控残差/视角注意融合缺陷信息；联合光度、感知和几何损失优化。</td>
+<td>固定高斯数量、图像与优化轮数，对增密、颜色初始化和视角融合做消融；按裂缝宽度、遮挡与视点数量分层评价。</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1080/13658816.2026.2682959">Pano2Cloud: enhancing street-view based point cloud by a dual-layer deep matching for 3D building façade reconstruction</a></td>
+<td>第一层按语义—空间聚类匹配相邻街景的注意框，第二层以注意约束的深度匹配连接特征点；轮廓驱动的点云增强改善立面完整性。</td>
+<td>固定全景图数量与位姿条件，交叉框级匹配、点级匹配和轮廓增强；按基线、重复纹理及遮挡留出，报告米制几何与两种完整率。</td>
+</tr>
+<tr>
+<td><a href="https://www.sciencedirect.com/science/article/pii/S0926580526000166">Efficient UAV trajectory optimization for fine-detailed 3D building reconstruction</a></td>
+<td>前端按可重建性安排观测路径，中间阶段转成空间导航约束，后端通过最优控制生成满足动力学与安全约束的连续轨迹。</td>
+<td>固定重建器与允许飞行区域，匹配视图预算比较几何路径和动力学可执行轨迹；将覆盖、重建误差、距离、时间和转弯代价联合评价。</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.07444">Building New York City with Agents</a></td>
+<td>地图、街景、航拍和网页事实形成粗结构规格，代理用分层SDK编写立面、构件与形状，经几何和视觉检查修改；强模型运行中的重复结构合并为可调用技能，供低成本代理复用。</td>
+<td>固定建筑证据和代理预算，比较基础SDK、强模型示范与技能库；按完整建筑和构件家族留出，评价几何一致性、关节有效性、技能复用与生成成本。</td>
+</tr>
+</tbody>
+</table></main></body></html>
