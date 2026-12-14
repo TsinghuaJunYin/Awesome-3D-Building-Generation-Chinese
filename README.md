@@ -6,6 +6,14 @@
 
 [专题综述](docs/research-brief.md) · [研究比较](docs/evidence.md) · [数据与指标](docs/benchmarks.md) · [逐篇分析](docs/papers.md) · [代码与数据](docs/software.md) · [JSON](data/papers.json) · [CSV](data/papers.csv)
 
+[![条件生成道路与建筑布局](assets/figures/robus-multimodal-height-layouts-2026-fig-07.png)](assets/figures/robus-multimodal-height-layouts-2026-fig-07.png)
+
+**条件生成道路与建筑布局。** 道路生成器接收属性条件；建筑图生成结合街区边界、图编码和建筑属性。
+
+图7 · Tao Li et al. · [Paper](https://www.mdpi.com/2073-431X/15/8/488) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**研究资源：** [数据与指标](docs/benchmarks.md) · [作者代码与实现](docs/software.md) · [来源索引](docs/by-source.md)
+
 ## Contents · 目录
 
 - [News](#news)
@@ -22,7 +30,27 @@
   - [重建到性能模拟](#重建到性能模拟)
   - [交互建模前序](#交互建模前序)
 
+## 数据与指标
+
+[数据与指标](docs/benchmarks.md) · [JSON](data/study-protocols.json) · [CSV](data/study-protocols.csv)
+
+[![数据表示沿处理链保持对应](assets/figures/robus-multimodal-height-layouts-2026-fig-02.png)](assets/figures/robus-multimodal-height-layouts-2026-fig-02.png)
+
+**数据表示沿处理链保持对应。** 道路、绿地、水体和建筑信息经对齐与裁剪，组织成图像、图结构和文本条件。
+
+图2 · Tao Li et al. · [Paper](https://www.mdpi.com/2073-431X/15/8/488) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+
+
+## 代码与数据
+
+[代码与数据](docs/software.md) · [来源索引](docs/by-source.md)
+
+
 ## News
+
+
+- **2026-12-13：** 增补4张有来源及许可标注的论文原图，连接方法、结果与评价解读。
 
 - **2026-12-11 · 几何与编辑比较：** 整合28项长方体/IFC编辑、程序CAD、屋顶线框、实体有效性、多模态对齐及内存/视点预算评价，将已有数值结果接入同条件比较设计。
 
@@ -46,6 +74,13 @@
 ### 2. 几何与拓扑：表征决定可生成和可修订的结构
 
 - **候选空间决定错误出现在哪里。** [PolyFit](https://doi.org/10.1109/iccv.2017.258)选择候选面，PolyGNN选择候选体，[PC2Mesh](https://doi.org/10.1016/j.isprsjprs.2026.09.022)联合生成几何与拓扑token。候选召回、选择误差、最终闭合性应逐层报告；[Delaunay Canopy](https://doi.org/10.1007/978-3-032-37432-5_33)等几何先验还可分别加入采样和结构选择。
+
+[![按坐标轴分配离散词表](assets/figures/bdc-perceptual-loop-lod2-2026-fig-04.png)](assets/figures/bdc-perceptual-loop-lod2-2026-fig-04.png)
+
+**按坐标轴分配离散词表。** x、y、z坐标进入各自的离散空间，再由自回归序列构造建筑网格；评价时同时记录量化精度、序列长度和网格结构。
+
+图4 · Lingfeng Liao et al. · [Paper](https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 - **反馈粒度与监督来源需要分开比较。** [BuildingGPT](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_BuildingGPT_Auto-Regressive_Building_Wireframe_Reconstruction_Model_with_Reinforcement_Learning_CVPR_2026_paper.html)采用序列偏好，GREO使用边级反馈，BWFNet引入足迹弱标注。相同标注与候选预算下，漏边、伪边和拓扑有效率能更直接定位收益。
 - **连接还要落到建筑用途。** [Building-GAN](https://openaccess.thecvf.com/content/ICCV2021/papers/Chang_Building-GAN_Graph-Conditioned_Architectural_Volumetric_Design_Generation_ICCV_2021_paper.pdf)、Building-Diffusion与MANSION分别连接功能图、体素和场景。多层测试应保留楼层对应、楼梯、门墙和孤立空间检查；参数化屋顶或网格转CAD还需检查操作可执行性及编辑后的实体有效性。
 
@@ -53,6 +88,13 @@
 
 - **输入范围也是先验。** [开放边界补全研究](https://doi.org/10.1016/j.autcon.2026.107052)区分完整对象框、部分观测框和检测框。[OccuPoint2Roof](https://doi.org/10.1016/j.jfranklin.2026.109128)先检测可见角点，再补缺失角点并决定连接；合成遮挡实验的顶点F1与边F1为0.933和0.913。评价时分别保留缺失区域、原可见区域、闭合率和错误跨洞连接。
 - **多模态收益受配准和尺度影响。** [LoD2-Former](https://doi.org/10.5194/isprs-annals-XI-2-2026-187-2026)融合航片与高度图，[双视图重建](https://doi.org/10.1016/j.autcon.2026.107138)通过极线采样建立对应。[多源LoD2融合](https://doi.org/10.5194/isprs-annals-XI-2-2026-127-2026)在1000栋建筑上报告0.445米屋顶表面RMSE，街景纹理另成分支。几何精度、配准误差和纹理覆盖应分别计量。
+
+[![共享样本上的高度图比较](assets/figures/cityzen-monocular-roof-models-2026-fig-03.png)](assets/figures/cityzen-monocular-roof-models-2026-fig-03.png)
+
+**共享样本上的高度图比较。** 同一Bologna样本并列呈现参考nDSM、DSMNet、HTC-DC-Net与TSE-Net输出。结合楼体边缘、局部细节及逐像素和逐建筑误差，追踪高度先验向三维几何的传播。
+
+图3 · Mehmet Büyükdemircioğlu et al. · [Paper](https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/351/2026/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 - **增加观测也有成本。** 补拍、[无人机轨迹规划](https://doi.org/10.1016/j.autcon.2026.106775)和[人工影像角点](https://doi.org/10.14358/PERS.25-00218R3)都会改变输入信息。记录实际视点、可见覆盖、人工修正时间及采集成本，才能与增加模型先验或合成训练样本公平比较。
 
 ### 4. 立面与细节：把开口、表面和资产信息分层量测
@@ -61,17 +103,51 @@
 - **图像边界的改进要追踪到网格。** [SharpSplat](https://arxiv.org/abs/2607.03872)监督RGB边界，[SF-Recon](https://doi.org/10.5194/isprs-annals-XI-2-2026-303-2026)利用法线梯度、跨视筛除和深度约束生成网格。保存边界图、高斯、深度与网格，分别检查图像质量、平面误差、接缝和实体有效率。
 - **细节预算应服从用途。** [REUrbanGS](https://openaccess.thecvf.com/content/ICCV2025/html/Yuan_Robust_and_Efficient_3D_Gaussian_Splatting_for_Urban_Scene_Reconstruction_ICCV_2025_paper.html)控制LoD密度，[DGE-GS](https://doi.org/10.1016/j.jobe.2026.116976)沿缺陷边界增密。高斯数量、面数和局部修订成本应与巡检、测量或模拟精度成对报告；纹理、曝光和HBIM对象身份也应各自验收。
 
+
+[![建筑层级与细节目标](assets/figures/bdc-perceptual-loop-lod2-2026-fig-01.png)](assets/figures/bdc-perceptual-loop-lod2-2026-fig-01.png)
+
+**建筑层级与细节目标。** 并列展示LoD2.0与LoD2.1/2.2的几何差异，将屋顶组合、附属构件和几何细分程度作为各自的评价对象。
+
+图1 · Lingfeng Liao et al. · [Paper](https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 ### 5. 城市生成：同时看条件控制、持续扩展与地域迁移
 
 - **地理对齐与外观质量分开检查。** [Sat2City v2](https://arxiv.org/abs/2606.24138)从v1的合成高度图与随机外观扩展到真实影像、弱对齐纹理网格，并以生成几何锚定材质。评价应保留几何、纹理、地理对齐和整城留出结果。
+
+[![在整片城区定位质量薄弱实例](assets/figures/bdc-perceptual-loop-lod2-2026-fig-07.png)](assets/figures/bdc-perceptual-loop-lod2-2026-fig-07.png)
+
+**在整片城区定位质量薄弱实例。** 京都城区的生成实例按BMQI质量高亮；保留建筑级评分与城市空间位置，可进一步按屋顶类型和邻域条件汇总误差。
+
+图7 · Lingfeng Liao et al. · [Paper](https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 - **扩展会改变已有区域。** [SynCity](https://openaccess.thecvf.com/content/ICCV2025/html/Engstler_SynCity_Training-Free_Generation_of_3D_Worlds_ICCV_2025_paper.html)逐块融合，Yo’City采用层次规划与场景图。逐轮记录旧区域漂移、接缝、实例重复和约束满足，比只评价最后一张城市图更能反映持续生成能力。
 - **控制条件与迁移难度共同定义任务。** [RoBus](https://doi.org/10.3390/computers15080488)对齐道路、高度、影像和文本，以空间连通分组处理重叠瓦片；[ArchWorld](https://neurips.cc/virtual/2026/poster/149360)关注地域误差。按城市、建筑类型、遮挡和高度来源分组，分别报告控制满足、多样性与跨城误差。
+
+[![由建筑轮廓匹配三维资产](assets/figures/robus-multimodal-height-layouts-2026-fig-09.png)](assets/figures/robus-multimodal-height-layouts-2026-fig-09.png)
+
+**由建筑轮廓匹配三维资产。** 二维轮廓匹配和三维特征相似度共同检索候选建筑资产，形成可感知的城市场景。
+
+图9 · Tao Li et al. · [Paper](https://www.mdpi.com/2073-431X/15/8/488) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ### 6. 评价：同时报告表面、关系和全输入覆盖
 
 - **几何贴近与工程通过率能给出不同排序。** [S2Bench](https://arxiv.org/abs/2611.28197)中，Sol的5厘米覆盖率为95.6%、mIoU为63.2%、全场景工程通过率为27.3%；Opus的工程通过率为37.5%。门窗宿主、墙缝、支撑路径和构件身份，应与表面误差并列。
+
+[![把网格质量分解到结构因素](assets/figures/bdc-perceptual-loop-lod2-2026-fig-03.png)](assets/figures/bdc-perceptual-loop-lod2-2026-fig-03.png)
+
+**把网格质量分解到结构因素。** BMQI分别组合屋顶邻接与丰富度、立面竖直性和整体封闭性。几何距离与这些结构分项配对报告，便于定位表面接近且连接质量各异的实例。
+
+图3 · Lingfeng Liao et al. · [Paper](https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 - **有效率必须标明分母。** [APM的RPLAN实验](https://arxiv.org/abs/2611.40922)在1000输入上返回859布局，其中732有效：返回有效率85.2%，全输入有效覆盖73.2%。输入、返回、完成、有效与失败类型应同时列出；完整住宅的同任务书比较另有设置。
 - **尺度与搜索预算属于结果条件。** [AstraLOD3](https://arxiv.org/abs/2609.28061)按每栋建筑的SfM尺度计算点云指标；[网格到CAD](https://doi.org/10.1016/j.jag.2026.105583)比较10、20、100条候选序列。比较前统一米制尺度、相机和采样，并列出候选数、修订次数与总时长。形态来源识别、形态相似和功能评价也应使用各自的标签。
+
+
+[![让矢量评价覆盖位置、边界与实例](assets/figures/roofvip-vector-image-benchmark-2026-fig-09.png)](assets/figures/roofvip-vector-image-benchmark-2026-fig-09.png)
+
+**让矢量评价覆盖位置、边界与实例。** 四个完整面板依次解释位置精度、线距离、重建评分和计数完整度。位置误差、建筑与屋顶F1以及实例数量各自对应清楚的比较对象。
+
+图9 · Chaikal Amrullah et al. · [Paper](https://isprs-annals.copernicus.org/articles/XI-2-2026/207/2026/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ### 7. 物理接口：沿几何转换追踪能耗、风与日照误差
 
@@ -79,10 +155,24 @@
 - **修复收益用共同物理任务衡量。** [LoD2图修复](https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-293-2026)连接水密性与流形一致性，[卫星风环境流程](https://doi.org/10.1016/j.buildenv.2026.114811)将规则化足迹送入CFD。保存原模型、修复模型和参考模型，在统一天气、材料、设备与时程下比较求解成功率、物理误差和修复量。
 - **筛选、回灌与引导改变生成流程的不同环节。** [热舒适扩散](https://doi.org/10.1016/j.buildenv.2026.115368)将较优模拟样本回灌训练，[Text2BIM](https://doi.org/10.1061/JCCEE5.CPENG-6386)使用领域规则，[Sketch-to-Energy](https://doi.org/10.1016/j.enbuild.2026.117387)连接逐时负荷。比较best-of-N、数据回灌和条件引导时，共享生成与求解预算，并对选中方案独立复核。
 
+
+[![用共同预算比较逐轮质量筛选](assets/figures/bdc-perceptual-loop-lod2-2026-fig-05.png)](assets/figures/bdc-perceptual-loop-lod2-2026-fig-05.png)
+
+**用共同预算比较逐轮质量筛选。** 四组独立序列展示BMQI阈值筛选中的形态变化。与物理评价连接时，分别记录评分接受、几何修复和模拟求解环节的候选数与成本。
+
+图5 · Lingfeng Liao et al. · [Paper](https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 ### 8. 成本与方案覆盖：计入共享准备、重复输出和失败
 
 - **指标空间的候选数可能高估设计选择。** [街区描述符投影研究](https://doi.org/10.1016/j.apenergy.2026.128733)把2000个NSGA-II指标候选投影为51个唯一可行街区。应报告唯一几何、可行覆盖和独立物理排序，再决定增加采样还是改进逆映射。
 - **复用收益随实例数量变化。** [APM](https://arxiv.org/abs/2611.40922)复用代理开发出的程序，[SemLite-GS](https://arxiv.org/abs/2611.19773)共享初始化、选择性更新实例。累计成本应包含程序开发、SfM、分割、初始化、单次执行和人工修订；在相同有效覆盖与质量下，比较不同生产规模的平均成本。
+
+
+[![把输入来源带入整城模型比较](assets/figures/cityzen-monocular-roof-models-2026-fig-05.png)](assets/figures/cityzen-monocular-roof-models-2026-fig-05.png)
+
+**把输入来源带入整城模型比较。** 同一Bologna瓦片与视角中，上图为CityZen预测高度驱动的模型，下图为Roofer的LiDAR高度驱动模型。比较时登记各自采集、训练、推断与修订成本，并统一建筑匹配和高度基准。
+
+图5 · Mehmet Büyükdemircioğlu et al. · [Paper](https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/351/2026/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## Papers
 
@@ -233,6 +323,13 @@
   单目高度估计、屋顶类型分类和模型驱动构造组成流水线；比较DSMNet、HTC-DC-Net和TSE-Net，轮廓限定几何范围，高度及语义驱动三维实例。
 
   输入包含RGB正射影像及建筑轮廓，依次评价推断高度、屋顶类别和最终模型。 交叉替换参考/预测高度和屋顶类别，分解三维误差；按城区和建筑类型留出，记录高度误差、屋顶匹配、体积与有效实体率。
+
+
+[![从正射影像走向LoD2建筑](assets/figures/cityzen-monocular-roof-models-2026-fig-01.png)](assets/figures/cityzen-monocular-roof-models-2026-fig-01.png)
+
+**从正射影像走向LoD2建筑。** CityZen将建筑轮廓、单目高度、屋顶分类和参数化重建串联，最后输出CityJSON与可视化模型。高度图预测、足迹级统计与地形对齐可分别检查。
+
+图1 · Mehmet Büyükdemircioğlu et al. · [Paper](https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/351/2026/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 - **[2026-07-15] [An integrated damage-fidelity and geometry-enhancing Gaussian Splatting framework for post-earthquake building reconstruction](https://www.sciencedirect.com/science/article/pii/S2352710226017985)** · *Journal of Building Engineering*
 
@@ -756,6 +853,13 @@
 
   论文报告72400配对样本；256×256瓦片、5m像元、20%重叠，组级8:1:1划分；高度来源及邻域补值分开保存。 固定空间划分和训练预算，比较图像、图及文本条件；分别评价道路连通、建筑有效率、密度/高度分布、控制满足率及多样性。
 
+[![从多模态城市图块到三维应用](assets/figures/robus-multimodal-height-layouts-2026-fig-01.png)](assets/figures/robus-multimodal-height-layouts-2026-fig-01.png)
+
+**从多模态城市图块到三维应用。** 栅格、道路图、建筑矢量与文字共同描述城市图块，建筑高度和密度条件连接后续三维场景。
+
+图1 · Tao Li et al. · [Paper](https://www.mdpi.com/2073-431X/15/8/488) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+
 - **[2026-06-27] [A surrogate-assisted framework for district-scale urban morphology optimization toward reduced building energy demand](https://doi.org/10.1016/j.apenergy.2026.128294)** · *Applied Energy*
 
   [Paper](https://doi.org/10.1016/j.apenergy.2026.128294) · [Code](https://github.com/haolinwang1313/Co-Opt-of-UM-and-ED-via-GA) · [Dataset](https://github.com/haolinwang1313/Co-Opt-of-UM-and-ED-via-GA/tree/main/data)
@@ -904,6 +1008,13 @@
 
   LoD2.0实验报告几何接近性平均改善13%、BMQI接近0.99；这些结果对应PLATEAU及作者定义的感知评价。实体有效性、细部开口和物理接口可作为后续独立评价层。 在相同候选数与轮数下比较一次生成、BMQI筛选和迭代反馈；同时保存相似性、唯一几何数量和独立实体检查，按建筑类型报告收益。
 
+
+[![以感知评分组织迭代生成](assets/figures/bdc-perceptual-loop-lod2-2026-fig-02.png)](assets/figures/bdc-perceptual-loop-lod2-2026-fig-02.png)
+
+**以感知评分组织迭代生成。** 图像条件、生成式建筑模型和质量阈值组成反馈回路；每轮保留候选网格与BMQI，再与固定候选数的一次生成比较。
+
+图2 · Lingfeng Liao et al. · [Paper](https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 - **[2026-09-28] [Towards AI-Generated 3D City Models: Bridging Research and Practice](https://doi.org/10.5194/isprs-archives-L-4-W2-2026-87-2026)** · *ISPRS Archives 2026*
 
   [Paper](https://doi.org/10.5194/isprs-archives-L-4-W2-2026-87-2026) · [PDF](https://isprs-archives.copernicus.org/articles/L-4-W2-2026/87/2026/isprs-archives-L-4-W2-2026-87-2026.pdf)
@@ -925,6 +1036,13 @@
   [Paper](https://isprs-annals.copernicus.org/articles/XI-2-2026/207/2026/) · [PDF](https://isprs-annals.copernicus.org/articles/XI-2-2026/207/2026/isprs-annals-XI-2-2026-207-2026.pdf)
 
   将高分辨率RGB正射影像与二维屋顶矢量配对，提供预定义训练、验证及测试划分，支持几何感知屋顶解析比较。
+
+
+[![按屋顶复杂度核对数据划分](assets/figures/roofvip-vector-image-benchmark-2026-fig-08.png)](assets/figures/roofvip-vector-image-benchmark-2026-fig-08.png)
+
+**按屋顶复杂度核对数据划分。** RoofVIP以几何复杂度分箱展示训练、验证和测试样本分布。评测可在固定划分内按复杂度汇总边界、角点及屋顶实例结果。
+
+图8 · Chaikal Amrullah et al. · [Paper](https://isprs-annals.copernicus.org/articles/XI-2-2026/207/2026/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 - **[2026-04-24] [ArchSym: Detecting 3D-Grounded Architectural Symmetries in the Wild](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_ArchSym_Detecting_3D-Grounded_Architectural_Symmetries_in_the_Wild_CVPR_2026_paper.html)** · *CVPR 2026*
 
@@ -1058,10 +1176,3 @@
 
 ### 交互建模前序
 
-## 数据与指标
-
-[数据与指标](docs/benchmarks.md) · [JSON](data/study-protocols.json) · [CSV](data/study-protocols.csv)
-
-## 代码与数据
-
-[代码与数据](docs/software.md) · [来源索引](docs/by-source.md)

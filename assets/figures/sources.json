@@ -1,0 +1,320 @@
+[
+  {
+    "paper_id": "robus-multimodal-height-layouts-2026",
+    "title": "RoBus: A Multimodal Dataset for Controllable Road Networks and Building Layout Generation",
+    "authors": [
+      "Tao Li",
+      "Ruihang Li",
+      "Huangnan Zheng",
+      "Heng Chen",
+      "Kehan Wang",
+      "Wangliang Guo",
+      "Hong Li",
+      "Shijian Li",
+      "Zhijie Pan"
+    ],
+    "paper_url": "https://www.mdpi.com/2073-431X/15/8/488",
+    "figure": 1,
+    "asset_url": "https://mdpi-res.com/computers/computers-15-00488/article_deploy/html/images/computers-15-00488-g001.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "a8029765523ed0aa4896c8a19655eb52e862462782f5828d93abe58285abc6d5",
+    "width": 3298,
+    "height": 1538,
+    "format": "PNG"
+  },
+  {
+    "paper_id": "robus-multimodal-height-layouts-2026",
+    "title": "RoBus: A Multimodal Dataset for Controllable Road Networks and Building Layout Generation",
+    "authors": [
+      "Tao Li",
+      "Ruihang Li",
+      "Huangnan Zheng",
+      "Heng Chen",
+      "Kehan Wang",
+      "Wangliang Guo",
+      "Hong Li",
+      "Shijian Li",
+      "Zhijie Pan"
+    ],
+    "paper_url": "https://www.mdpi.com/2073-431X/15/8/488",
+    "figure": 2,
+    "asset_url": "https://mdpi-res.com/computers/computers-15-00488/article_deploy/html/images/computers-15-00488-g002.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "9cbe608adecb4557d9118a91e50141d486dc5bcb0a69ed86894d700ad8403046",
+    "width": 3312,
+    "height": 1272,
+    "format": "PNG"
+  },
+  {
+    "paper_id": "robus-multimodal-height-layouts-2026",
+    "title": "RoBus: A Multimodal Dataset for Controllable Road Networks and Building Layout Generation",
+    "authors": [
+      "Tao Li",
+      "Ruihang Li",
+      "Huangnan Zheng",
+      "Heng Chen",
+      "Kehan Wang",
+      "Wangliang Guo",
+      "Hong Li",
+      "Shijian Li",
+      "Zhijie Pan"
+    ],
+    "paper_url": "https://www.mdpi.com/2073-431X/15/8/488",
+    "figure": 7,
+    "asset_url": "https://mdpi-res.com/computers/computers-15-00488/article_deploy/html/images/computers-15-00488-g007.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "8643cecc571bf840645a9475e7463a5f649a140465900ec0fe0f6ded4a4ddf41",
+    "width": 3282,
+    "height": 1155,
+    "format": "PNG"
+  },
+  {
+    "paper_id": "robus-multimodal-height-layouts-2026",
+    "title": "RoBus: A Multimodal Dataset for Controllable Road Networks and Building Layout Generation",
+    "authors": [
+      "Tao Li",
+      "Ruihang Li",
+      "Huangnan Zheng",
+      "Heng Chen",
+      "Kehan Wang",
+      "Wangliang Guo",
+      "Hong Li",
+      "Shijian Li",
+      "Zhijie Pan"
+    ],
+    "paper_url": "https://www.mdpi.com/2073-431X/15/8/488",
+    "figure": 9,
+    "asset_url": "https://mdpi-res.com/computers/computers-15-00488/article_deploy/html/images/computers-15-00488-g009.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "a847389d9cb91153375b49cd271e29123a4754a4cc6ad6b594b1d6a4388db4b6",
+    "width": 2929,
+    "height": 1336,
+    "format": "PNG"
+  },
+  {
+    "paper_id": "bdc-perceptual-loop-lod2-2026",
+    "title": "Closing the Loop: Perceptually-Guided Iterative Generation of LoD2.0 3D Building Meshes for Building Digital Cousin development",
+    "authors": [
+      "Lingfeng Liao",
+      "Chenbo Zhao",
+      "Yoshihide Sekimoto",
+      "Yoshiki Ogawa"
+    ],
+    "paper_url": "https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026",
+    "figure": 1,
+    "asset_url": "https://isprs-annals.copernicus.org/articles/XII-4-W1-2026/227/2026/isprs-annals-XII-4-W1-2026-227-2026.pdf#page=1",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "1b4c583766e8739eb299fc3558d90afc469469bfd22d1f1160031a9d6530c93f",
+    "width": 1030,
+    "height": 370,
+    "transformations": "Complete embedded paper figure extracted as PNG; original panels, colours, axes and legends retained.",
+    "format": "PNG"
+  },
+  {
+    "paper_id": "bdc-perceptual-loop-lod2-2026",
+    "title": "Closing the Loop: Perceptually-Guided Iterative Generation of LoD2.0 3D Building Meshes for Building Digital Cousin development",
+    "authors": [
+      "Lingfeng Liao",
+      "Chenbo Zhao",
+      "Yoshihide Sekimoto",
+      "Yoshiki Ogawa"
+    ],
+    "paper_url": "https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026",
+    "figure": 2,
+    "asset_url": "https://isprs-annals.copernicus.org/articles/XII-4-W1-2026/227/2026/isprs-annals-XII-4-W1-2026-227-2026.pdf#page=4",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "7b6cc0b74650d07302d665094a28f5ab2b370133b0fafd787d47ad794b5b2a7d",
+    "width": 2002,
+    "height": 896,
+    "transformations": "Complete embedded paper figure extracted as PNG; original panels, colours, axes and legends retained.",
+    "format": "PNG"
+  },
+  {
+    "paper_id": "bdc-perceptual-loop-lod2-2026",
+    "title": "Closing the Loop: Perceptually-Guided Iterative Generation of LoD2.0 3D Building Meshes for Building Digital Cousin development",
+    "authors": [
+      "Lingfeng Liao",
+      "Chenbo Zhao",
+      "Yoshihide Sekimoto",
+      "Yoshiki Ogawa"
+    ],
+    "paper_url": "https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026",
+    "figure": 3,
+    "asset_url": "https://isprs-annals.copernicus.org/articles/XII-4-W1-2026/227/2026/isprs-annals-XII-4-W1-2026-227-2026.pdf#page=4",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "edddedec7b793d21acec02225ec1af549a79637c665d9db8a02662b030c9d6bd",
+    "width": 2110,
+    "height": 548,
+    "transformations": "Complete embedded paper figure extracted as PNG; original panels, colours, axes and legends retained.",
+    "format": "PNG"
+  },
+  {
+    "paper_id": "bdc-perceptual-loop-lod2-2026",
+    "title": "Closing the Loop: Perceptually-Guided Iterative Generation of LoD2.0 3D Building Meshes for Building Digital Cousin development",
+    "authors": [
+      "Lingfeng Liao",
+      "Chenbo Zhao",
+      "Yoshihide Sekimoto",
+      "Yoshiki Ogawa"
+    ],
+    "paper_url": "https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026",
+    "figure": 4,
+    "asset_url": "https://isprs-annals.copernicus.org/articles/XII-4-W1-2026/227/2026/isprs-annals-XII-4-W1-2026-227-2026.pdf#page=5",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "e063d4b3c96d158c18f8fb5cd2a3e14952794ca56eeed61f83bb9ab3d40a35d0",
+    "width": 2096,
+    "height": 798,
+    "transformations": "Complete embedded paper figure extracted as PNG; original panels, colours, axes and legends retained.",
+    "format": "PNG"
+  },
+  {
+    "paper_id": "bdc-perceptual-loop-lod2-2026",
+    "title": "Closing the Loop: Perceptually-Guided Iterative Generation of LoD2.0 3D Building Meshes for Building Digital Cousin development",
+    "authors": [
+      "Lingfeng Liao",
+      "Chenbo Zhao",
+      "Yoshihide Sekimoto",
+      "Yoshiki Ogawa"
+    ],
+    "paper_url": "https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026",
+    "figure": 5,
+    "asset_url": "https://isprs-annals.copernicus.org/articles/XII-4-W1-2026/227/2026/isprs-annals-XII-4-W1-2026-227-2026.pdf#page=6",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "df17d69074b73cd80d7391f0c6077bc74676f6528c226b6b4c07338bab83f650",
+    "width": 1570,
+    "height": 1126,
+    "transformations": "Complete embedded paper figure extracted as PNG; original panels, colours, axes and legends retained.",
+    "format": "PNG"
+  },
+  {
+    "paper_id": "bdc-perceptual-loop-lod2-2026",
+    "title": "Closing the Loop: Perceptually-Guided Iterative Generation of LoD2.0 3D Building Meshes for Building Digital Cousin development",
+    "authors": [
+      "Lingfeng Liao",
+      "Chenbo Zhao",
+      "Yoshihide Sekimoto",
+      "Yoshiki Ogawa"
+    ],
+    "paper_url": "https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026",
+    "figure": 7,
+    "asset_url": "https://isprs-annals.copernicus.org/articles/XII-4-W1-2026/227/2026/isprs-annals-XII-4-W1-2026-227-2026.pdf#page=7",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "7d66d891057dbfcf82c2649787dd20f3dfcbafdbab63046d0c51287932836ace",
+    "width": 1864,
+    "height": 720,
+    "transformations": "Complete embedded paper figure extracted as PNG; original panels, colours, axes and legends retained.",
+    "format": "PNG"
+  },
+  {
+    "paper_id": "cityzen-monocular-roof-models-2026",
+    "title": "CityZen: LOD2 building reconstruction with a point cloud-free model-driven approach",
+    "authors": [
+      "Mehmet Büyükdemircioğlu",
+      "Ibrahim Sall",
+      "Simone Rigon",
+      "Fabio Remondino"
+    ],
+    "paper_url": "https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/351/2026/",
+    "figure": 1,
+    "asset_url": "https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/351/2026/isprs-archives-XLIX-B2-2026-351-2026.pdf#page=3",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "e9e3764b22e1e3c4381bafb7e4b31c4e185e5b9ce301e1a95ba4482c50d8e500",
+    "width": 1002,
+    "height": 2386,
+    "transformations": "Complete embedded paper figure extracted as PNG; original panels, colours, axes and legends retained.",
+    "format": "PNG"
+  },
+  {
+    "paper_id": "cityzen-monocular-roof-models-2026",
+    "title": "CityZen: LOD2 building reconstruction with a point cloud-free model-driven approach",
+    "authors": [
+      "Mehmet Büyükdemircioğlu",
+      "Ibrahim Sall",
+      "Simone Rigon",
+      "Fabio Remondino"
+    ],
+    "paper_url": "https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/351/2026/",
+    "figure": 3,
+    "asset_url": "https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/351/2026/isprs-archives-XLIX-B2-2026-351-2026.pdf#page=5",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "7249d157eecf39ee240ee7dd31ffbebda8ddfaff29b63ed36c21185ba1176119",
+    "width": 1044,
+    "height": 1044,
+    "transformations": "Complete embedded paper figure extracted as PNG; original panels, colours, axes and legends retained.",
+    "format": "PNG"
+  },
+  {
+    "paper_id": "cityzen-monocular-roof-models-2026",
+    "title": "CityZen: LOD2 building reconstruction with a point cloud-free model-driven approach",
+    "authors": [
+      "Mehmet Büyükdemircioğlu",
+      "Ibrahim Sall",
+      "Simone Rigon",
+      "Fabio Remondino"
+    ],
+    "paper_url": "https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/351/2026/",
+    "figure": 5,
+    "asset_url": "https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/351/2026/isprs-archives-XLIX-B2-2026-351-2026.pdf#page=7",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "94f33e6068acd40fa028658bd4f7667edc581414af22a495ae88b4427a232c4d",
+    "width": 2174,
+    "height": 1425,
+    "transformations": "Complete figure rendered from its main-paper page; all panels, labels, original colours and legends retained; surrounding page text and publisher caption omitted.",
+    "format": "PNG"
+  },
+  {
+    "paper_id": "roofvip-vector-image-benchmark-2026",
+    "title": "RoofVIP Benchmark Dataset: 2D Roof Planar Polygons and Very High-Resolution Digital Orthophotos Pairs for Building Roof Reconstruction",
+    "authors": [
+      "Chaikal Amrullah",
+      "Daniel Panangian",
+      "Guneet Mutreja",
+      "Youssef Abdelhedi",
+      "Ksenia Bittner"
+    ],
+    "paper_url": "https://isprs-annals.copernicus.org/articles/XI-2-2026/207/2026/",
+    "figure": 8,
+    "asset_url": "https://isprs-annals.copernicus.org/articles/XI-2-2026/207/2026/isprs-annals-XI-2-2026-207-2026.pdf#page=5",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "b6e738b2d8fb109f944a4ca0169a72fc35389088ec39a5cc00c8c2cf69a72363",
+    "width": 1884,
+    "height": 654,
+    "transformations": "Complete embedded paper figure extracted as PNG; original panels, colours, axes and legends retained.",
+    "format": "PNG"
+  },
+  {
+    "paper_id": "roofvip-vector-image-benchmark-2026",
+    "title": "RoofVIP Benchmark Dataset: 2D Roof Planar Polygons and Very High-Resolution Digital Orthophotos Pairs for Building Roof Reconstruction",
+    "authors": [
+      "Chaikal Amrullah",
+      "Daniel Panangian",
+      "Guneet Mutreja",
+      "Youssef Abdelhedi",
+      "Ksenia Bittner"
+    ],
+    "paper_url": "https://isprs-annals.copernicus.org/articles/XI-2-2026/207/2026/",
+    "figure": 9,
+    "asset_url": "https://isprs-annals.copernicus.org/articles/XI-2-2026/207/2026/isprs-annals-XI-2-2026-207-2026.pdf#page=7",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "e6c7fb4bf2c309242b4092940f97e1c23352e663ed9100a713ff5a1168a93c74",
+    "width": 870,
+    "height": 2508,
+    "transformations": "Complete figure rendered from its main-paper page; all panels, labels, original colours and legends retained; surrounding page text and publisher caption omitted.",
+    "format": "PNG"
+  }
+]
